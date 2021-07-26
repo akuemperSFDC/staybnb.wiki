@@ -1,1 +1,33 @@
--
+## authentication/ authorization
+
+> * GET /api/auth - authenticates the user
+> * GET /api/auth/logout - logs the user out
+> * GET /api/auth/unauthorized - return unauthorized JSON
+> * POST /api/auth/login - logs the user in
+> * POST /api/auth/signup - registers the new user in the database
+
+## users
+
+> * GET /api/users - returns a list of all the users
+> * GET /api/users/<int:user_id> returns details on an individual user
+
+## listings
+
+> * GET /api/listings - returns a list of all the listings
+> * GET /api/listings/<int:users_id> - returns all of the listings associated with one user (a user can have/host multiple listings)
+> * GET /api/listings/<int:listing_id> - returns one listing based on listing id
+> * POST /api/listings - create a new listing
+> * PUT /api/listings - edit a listing
+> * DELETE /api/listings/<int:listing_id> - delete a listing 
+
+## reviews
+
+> * GET /api/reviews - returns a list of all reviews
+> * GET /api/reviews/<int:user_id> - returns a list of all reviews by a specified user
+> * GET /api/reviews/<int:listing_id> - returns a list of all reviews for a specified listing
+> * POST /api/reviews - create a review
+> * PUT /api/reviews - edit a review
+> * DELETE /api/reviews - delete a review
+
+
+
