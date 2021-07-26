@@ -33,6 +33,9 @@
 > * GET /api/bookings - return all bookings
 > * GET /api/bookings/<int:user_id> - return all bookings for a specified user
 > * GET /api/bookings/<int:listing_id> - return all bookings for a specified property/listing
+> * POST /api/bookings - create a new booking
+> * PUT /api/bookings - edit a booking
+> * DELETE /api/bookings - delete a booking
 
 
 
