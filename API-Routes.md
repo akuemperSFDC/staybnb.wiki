@@ -29,5 +29,13 @@
 > * PUT /api/reviews - edit a review
 > * DELETE /api/reviews - delete a review
 
+## bookings
+> * GET /api/bookings - return all bookings
+> * GET /api/bookings/<int:user_id> - return all bookings for a specified user
+> * GET /api/bookings/<int:listing_id> - return all bookings for a specified property/listing
+
+
+
+
 
 
