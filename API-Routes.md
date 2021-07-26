@@ -10,6 +10,7 @@
 
 > * GET /api/users - returns a list of all the users
 > * GET /api/users/<int:user_id> returns details on an individual user
+> * PUT /api/users/<int:user_id> - edit user information if logged in
 
 ## Listings
 
