@@ -18,23 +18,26 @@
 >>>> * I would like to try again without needing to refill out the form.
 
 ## Demo User
-> * As a new visitor / unauthorized user, I would like to see a button on the sign up and log in pages that allows me to view the site as a guest.
->> * When I’m on either the sign up or log in pages.
->>> * I can click on a demo button to log me in as if I made an account.
+> * As a new visitor / unauthorized user, I would like to see a button on the signup and login pages that allows me to view the site as a guest.
+>> * When I’m on either the signup or log-in pages.
+>>> * I can click on a demo button to log in as if I made an account.
 >>> * I will have all the functionality of a user that signed up.
 
 ## Log Out
-> * As a logged in user, I want to log out via a logout button on the navigation bar.
+> * As a logged-in user, I want to log out via a logout button on the navigation bar.
 >> * While on any page on the site
->>> * I can logout and be redirected to the splash page. 
+>>> * I can log out and be redirected to the splash page. 
 
 # Viewing the homepage
 > * As a logged in user, I want to see a simple, clean homepage with a search bar
 >> * The search bar will have 4 inputs
 >>> * Location
->>> * Check in date
+>>> * Check-in date
 >>> * Check out date
 >>> * Number of guests
+>> * After searching
+>>> * Present a list of all properties that meet search criteria 
+>>> * Show a map of properties, with pins representing the general area of the property
 
 # Create a listing
 > * As a logged in user, I want to be able to create a new listing
