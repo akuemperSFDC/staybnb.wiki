@@ -1,4 +1,4 @@
-## authentication/ authorization
+## Authentication/Authorization
 
 > * GET /api/auth - authenticates the user
 > * GET /api/auth/logout - logs the user out
@@ -6,12 +6,12 @@
 > * POST /api/auth/login - logs the user in
 > * POST /api/auth/signup - registers the new user in the database
 
-## users
+## Users
 
 > * GET /api/users - returns a list of all the users
 > * GET /api/users/<int:user_id> returns details on an individual user
 
-## listings
+## Listings
 
 > * GET /api/listings - returns a list of all the listings
 > * GET /api/listings/<int:users_id> - returns all of the listings associated with one user (a user can have/host multiple listings)
@@ -20,7 +20,7 @@
 > * PUT /api/listings - edit a listing
 > * DELETE /api/listings/<int:listing_id> - delete a listing 
 
-## reviews
+## Reviews
 
 > * GET /api/reviews - returns a list of all reviews
 > * GET /api/reviews/<int:user_id> - returns a list of all reviews by a specified user
@@ -29,7 +29,7 @@
 > * PUT /api/reviews - edit a review
 > * DELETE /api/reviews - delete a review
 
-## bookings
+## Bookings
 > * GET /api/bookings - return all bookings
 > * GET /api/bookings/<int:user_id> - return all bookings for a specified user
 > * GET /api/bookings/<int:listing_id> - return all bookings for a specified property/listing
