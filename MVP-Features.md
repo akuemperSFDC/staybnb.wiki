@@ -16,3 +16,9 @@
 * Ability for the user who completed the stay to edit their review or delete their review
 * Users who have not stayed or completed a stay will be prohibited from leaving a review
 * Users who have completed a stay will only be able to leave one review
+
+## Stretch goals
+* Implement Google Maps API to show search results pinned on a map
+* Implement Google Maps API to show general location of the property on the listing page
+* Set up AWS for image uploads when creating a listing
+* Set up AWS for image uploads when signing up for an account
