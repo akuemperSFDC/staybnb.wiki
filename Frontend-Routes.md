@@ -3,6 +3,7 @@
 > * '/'
 > * '/login'
 > * '/signup'
+> * '/results' - shows search results of listings based on input parameters
 > * '/listings/:listing-id' - view a listing
 > * '/listings/edit/:listing-id' - edit a listing if you are the host of the listing
 > * '/listings/:listing-id/reservations' - show all reservations for a specified property if logged in as host
