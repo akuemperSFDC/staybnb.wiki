@@ -17,6 +17,7 @@
 > * GET /api/listings - returns a list of all the listings
 > * GET /api/listings/<int:users_id> - returns all of the listings associated with one user (a user can have/host multiple listings)
 > * GET /api/listings/<int:listing_id> - returns one listing based on listing id
+> * GET /api/listings/<city_state> - returns listings based on city and state
 > * POST /api/listings - create a new listing
 > * PUT /api/listings - edit a listing
 > * DELETE /api/listings/<int:listing_id> - delete a listing 
