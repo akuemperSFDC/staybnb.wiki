@@ -43,6 +43,9 @@
 > * As a logged in user, I want to be able to create a new listing
 >> * When creating the listing
 >>> * I will be prompted with a form that has multiple required input fields, specifying information about the property I am trying to host
+>> * After creating a listing
+>>> * I will be able to edit all the fields of my listing
+>>> * I will be able to delete my listing, but will be prompted to confirm my deletion
 
 # Booking a reservation
 > * As a logged in user,  I want to be able to reserve a listing for a specified range of dates
