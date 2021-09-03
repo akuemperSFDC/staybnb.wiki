@@ -5,7 +5,7 @@ Staybnb is a single-page web application inspired by the peer-to-peer marketplac
 ## Links
 
 > * [API Routes](https://github.com/AKuemper/staybnb/wiki/API-Routes)
-> [Database Schema](https://github.com/AKuemper/staybnb/wiki/Database-Schema)
+> * [Database Schema](https://github.com/AKuemper/staybnb/wiki/Database-Schema)
 > * [Frontend Routes](https://github.com/AKuemper/staybnb/wiki/Frontend-Routes)
-[Feature List](https://github.com/AKuemper/staybnb/wiki/MVP-Features)
-[User Stories](https://github.com/AKuemper/staybnb/wiki/User-Stories)
+> * [Feature List](https://github.com/AKuemper/staybnb/wiki/MVP-Features)
+> * [User Stories](https://github.com/AKuemper/staybnb/wiki/User-Stories)
